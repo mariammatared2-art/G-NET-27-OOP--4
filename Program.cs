@@ -21,6 +21,31 @@
             // override : Used in the child class to explicitly state that the method is replacing the parent's version.
 
             #endregion
+
+            #region Part 2
+
+            //Cinema myCinema = new Cinema();
+            //Console.WriteLine("Cinema Opened.");
+            //var t1 = new StandardTicket { TicketId = 1, MovieName = "Inception", SeatNumber = 42 };
+            //t1.SetPrice(100);
+
+            //var t2 = new VIPTicket { TicketId = 2, MovieName = "Avatar", LoungeAccess = "Gold Lounge", ServiceFee = 50 };
+            //t2.SetPrice(100, 2.5m);
+
+            //var t3 = new IMAXTicket { TicketId = 3, MovieName = "Interstellar", Is3D = true };
+            //t3.SetPrice(150);
+
+            //myCinema.AddTicket(t1);
+            //myCinema.AddTicket(t2);
+            //myCinema.AddTicket(t3);
+
+            //myCinema.PrintAllTickets();
+
+            //Cinema.ProcessTicket(t2);
+
+            //Console.WriteLine("\nCinema Closed.");
+
+            #endregion
         }
     }
 }
